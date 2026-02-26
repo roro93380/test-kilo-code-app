@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Gold diamond/gem icon representing Pépite -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M54,24L72,42L54,78L36,42Z"/>
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M54,24L60,42L54,54L48,42Z"/>
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M48,42L54,54L36,42Z"/>
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M60,42L72,42L54,54Z"/>
+</vector>

@@ -39,6 +39,7 @@ The project is a complete Android application (Kotlin + Jetpack Compose) called 
 - [x] Haptic feedback (vibration on start/stop recording)
 - [x] Notification system (recording, analyzing, results)
 - [x] ProGuard rules for release builds
+- [x] App icons (adaptive icons with gold gem design)
 
 ## Current Structure
 
@@ -76,3 +77,4 @@ The project is a complete Android application (Kotlin + Jetpack Compose) called 
 |------|---------|
 | Initial | Next.js template created |
 | 2026-02-26 | Full Pépite Android app created with all 17 screens, services, and Gemini AI integration |
+| 2026-02-26 | Verified app code structure, added missing app icons (adaptive icons with gold gem design) |

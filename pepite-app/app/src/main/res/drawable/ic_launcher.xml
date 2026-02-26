@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Black background -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M0,0h48v48h-48z"/>
+    <!-- Gold diamond/gem icon -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M24,8L36,20L24,40L12,20Z"/>
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M24,8L27,20L24,26L21,20Z"/>
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M21,20L24,26L12,20Z"/>
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M27,20L36,20L24,26Z"/>
+</vector>
