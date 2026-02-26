@@ -1,87 +1,78 @@
-# Active Context: Next.js Starter Template
+# Active Context: Pépite Android App
 
 ## Current State
 
-**Template Status**: ✅ Ready for development
+**Project Status**: ✅ Full Android app created in `pepite-app/` directory
 
-The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. It's ready for AI-assisted expansion to build any type of application.
+The project is a complete Android application (Kotlin + Jetpack Compose) called "Pépite" - a shopping deal scanner that records the screen, analyzes content with Gemini AI, and finds profitable deals.
 
 ## Recently Completed
 
-- [x] Base Next.js 16 setup with App Router
-- [x] TypeScript configuration with strict mode
-- [x] Tailwind CSS 4 integration
-- [x] ESLint configuration
-- [x] Memory bank documentation
-- [x] Recipe system for common features
+- [x] Full Android project structure with Gradle build system
+- [x] Kotlin + Jetpack Compose UI framework
+- [x] "Midnight Trading" OLED dark theme (#000000 background, #FFD700 gold accent)
+- [x] Quick Settings Tile (PepiteTileService) for launching scans
+- [x] MediaProjection screen recording service
+- [x] Floating bubble overlay (Messenger-style) with rotating red border
+- [x] Gemini 1.5 Flash API integration for video analysis
+- [x] Room database with DAOs for Pepite, Scan, UserProfile
+- [x] DataStore preferences for app settings
+- [x] Navigation Compose with full nav graph
+- [x] All 17 screens implemented:
+  - Splash Screen (animated logo)
+  - Onboarding (3 pages: welcome, permissions, tile setup)
+  - Login / Register / Forgot Password
+  - Tutorial (3 overlays)
+  - Dashboard (feed with stats, empty state)
+  - Results List
+  - Pepite Detail (financial analysis)
+  - Favorites
+  - Trash (with empty trash)
+  - History
+  - Settings
+  - Edit Profile
+  - Subscription
+  - Premium Upgrade
+  - Notification Settings
+  - Help (FAQ)
+- [x] Swipe actions on cards (right=favorite, left=trash)
+- [x] Haptic feedback (vibration on start/stop recording)
+- [x] Notification system (recording, analyzing, results)
+- [x] ProGuard rules for release builds
 
 ## Current Structure
 
-| File/Directory | Purpose | Status |
-|----------------|---------|--------|
-| `src/app/page.tsx` | Home page | ✅ Ready |
-| `src/app/layout.tsx` | Root layout | ✅ Ready |
-| `src/app/globals.css` | Global styles | ✅ Ready |
-| `.kilocode/` | AI context & recipes | ✅ Ready |
+| Directory | Purpose | Status |
+|-----------|---------|--------|
+| `pepite-app/` | Android app root | ✅ Complete |
+| `pepite-app/app/src/main/java/com/pepite/app/` | Kotlin source | ✅ Complete |
+| `pepite-app/app/src/main/java/com/pepite/app/data/` | Data layer (Room, API) | ✅ Complete |
+| `pepite-app/app/src/main/java/com/pepite/app/service/` | Android services | ✅ Complete |
+| `pepite-app/app/src/main/java/com/pepite/app/ui/` | UI layer (Compose) | ✅ Complete |
+| `pepite-app/app/src/main/res/` | Resources | ✅ Complete |
 
-## Current Focus
+## Tech Stack
 
-The template is ready. Next steps depend on user requirements:
+- **Language**: Kotlin
+- **UI**: Jetpack Compose + Material 3
+- **Database**: Room
+- **Network**: Ktor
+- **Serialization**: Kotlinx Serialization
+- **Navigation**: Navigation Compose
+- **Preferences**: DataStore
+- **Image Loading**: Coil 3
+- **AI**: Gemini 1.5 Flash API
 
-1. What type of application to build
-2. What features are needed
-3. Design/branding preferences
+## Setup Instructions
 
-## Quick Start Guide
-
-### To add a new page:
-
-Create a file at `src/app/[route]/page.tsx`:
-```tsx
-export default function NewPage() {
-  return <div>New page content</div>;
-}
-```
-
-### To add components:
-
-Create `src/components/` directory and add components:
-```tsx
-// src/components/ui/Button.tsx
-export function Button({ children }: { children: React.ReactNode }) {
-  return <button className="px-4 py-2 bg-blue-600 text-white rounded">{children}</button>;
-}
-```
-
-### To add a database:
-
-Follow `.kilocode/recipes/add-database.md`
-
-### To add API routes:
-
-Create `src/app/api/[route]/route.ts`:
-```tsx
-import { NextResponse } from "next/server";
-
-export async function GET() {
-  return NextResponse.json({ message: "Hello" });
-}
-```
-
-## Available Recipes
-
-| Recipe | File | Use Case |
-|--------|------|----------|
-| Add Database | `.kilocode/recipes/add-database.md` | Data persistence with Drizzle + SQLite |
-
-## Pending Improvements
-
-- [ ] Add more recipes (auth, email, etc.)
-- [ ] Add example components
-- [ ] Add testing setup recipe
+1. Open `pepite-app/` in Android Studio
+2. Set `GEMINI_API_KEY` in `gradle.properties`
+3. Build and run on Android 10+ device
+4. Add "Pépite Scan" tile to Quick Settings
 
 ## Session History
 
 | Date | Changes |
 |------|---------|
-| Initial | Template created with base setup |
+| Initial | Next.js template created |
+| 2026-02-26 | Full Pépite Android app created with all 17 screens, services, and Gemini AI integration |

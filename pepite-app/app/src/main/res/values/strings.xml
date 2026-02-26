@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pépite</string>
+    <string name="tile_label">Pépite Scan</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Bienvenue sur Pépite</string>
+    <string name="onboarding_desc_1">Trouvez les meilleures affaires en un scan</string>
+    <string name="onboarding_title_2">Permissions nécessaires</string>
+    <string name="onboarding_desc_2">Pour analyser vos apps de shopping</string>
+    <string name="onboarding_title_3">Ajoutez la tuile rapide</string>
+    <string name="onboarding_desc_3">Lancez un scan depuis vos raccourcis</string>
+
+    <!-- Auth -->
+    <string name="login">Connexion</string>
+    <string name="register">Inscription</string>
+    <string name="forgot_password">Mot de passe oublié ?</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="username">Nom d\'utilisateur</string>
+
+    <!-- Dashboard -->
+    <string name="my_hunts">Mes Chasses</string>
+    <string name="start_scan">+ SCAN</string>
+    <string name="empty_state_title">Aucune pépite trouvée</string>
+    <string name="empty_state_desc">Lancez votre premier scan pour découvrir des pépites !</string>
+
+    <!-- Notifications -->
+    <string name="scan_in_progress">Scan en cours…</string>
+    <string name="stop">Arrêter</string>
+    <string name="scan_complete">Scan terminé 💎</string>
+    <string name="analysis_complete">Analyse terminée</string>
+
+    <!-- Navigation -->
+    <string name="favorites">Favoris</string>
+    <string name="trash">Corbeille</string>
+    <string name="history">Historique</string>
+    <string name="settings">Réglages</string>
+    <string name="help">Aide</string>
+    <string name="edit_profile">Modifier profil</string>
+    <string name="subscription">Abonnement</string>
+    <string name="premium">Premium</string>
+    <string name="notification_settings">Notifications</string>
+
+    <!-- Actions -->
+    <string name="save">Sauvegarder</string>
+    <string name="delete">Supprimer</string>
+    <string name="open_listing">Ouvrir l\'annonce</string>
+    <string name="view_results">Voir les résultats</string>
+    <string name="upgrade_premium">Passer Premium</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_recording">Enregistrement d\'écran</string>
+    <string name="channel_recording_desc">Notifications pendant l\'enregistrement</string>
+    <string name="channel_results">Résultats d\'analyse</string>
+    <string name="channel_results_desc">Notifications des résultats de scan</string>
+    <string name="channel_bubble">Bulle flottante</string>
+    <string name="channel_bubble_desc">Service de bulle flottante</string>
+</resources>
